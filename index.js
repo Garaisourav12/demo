@@ -14,3 +14,4 @@ const not = (cb) => {
 const isOdd = not(isEven)
 
 isOdd();
+// new code
